@@ -1,5 +1,7 @@
 # pi-done
 
+[![npm version](https://img.shields.io/npm/v/pi-done.svg)](https://www.npmjs.com/package/pi-done)
+
 A small [pi](https://pi.dev) package that adds a `/done` command.
 
 `/done` is for wrapping up work in a git repository. It checks that the working tree is clean, returns to the repository's default branch, pulls the latest changes, and starts a fresh pi session.
@@ -31,7 +33,7 @@ pi -e npm:pi-done
 ### From a local checkout
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/robzolkos/pi-done.git
 cd pi-done
 pi install ./
 ```
@@ -80,3 +82,17 @@ The extension entry point is [`src/index.ts`](src/index.ts).
 ## License
 
 MIT
+
+## Publishing
+
+This repository is ready to publish as an unscoped npm package:
+
+```bash
+npm publish
+```
+
+After publication, pi users can install it with:
+
+```bash
+pi install npm:pi-done
+```

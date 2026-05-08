@@ -4,7 +4,15 @@
   "description": "Pi package that adds a /done command to reset to the default git branch, pull, and start a new session.",
   "type": "module",
   "license": "MIT",
-  "author": "",
+  "author": "Rob Zolkos",
+  "homepage": "https://github.com/robzolkos/pi-done#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robzolkos/pi-done.git"
+  },
+  "bugs": {
+    "url": "https://github.com/robzolkos/pi-done/issues"
+  },
   "keywords": [
     "pi-package",
     "pi-extension",
